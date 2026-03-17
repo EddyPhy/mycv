@@ -1,0 +1,38 @@
+ body{background-color: #49a3ad;}
+
+h1{ color: rgb(10, 59, 10);
+    text-align: center;
+    font-weight: bolder;   
+}
+
+hr{
+    border-color: rgb(13, 13, 146) ;
+}
+
+h2{ color: rgb(10, 59, 10);
+
+}
+
+p{
+    font-style: normal;
+    font-size: 20px;
+}
+
+li{
+   font-size: 20px; 
+}
+
+.content,th,td,tr{
+    border-color: black;
+    border-width: 2px;
+    border-collapse: collapse;
+    
+}
+
+td{
+    font-size: 20px;
+}
+
+h3{
+    font-size: 20px;
+}
